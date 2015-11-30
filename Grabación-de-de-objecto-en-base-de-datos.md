@@ -1,7 +1,4 @@
-` //inicio la fabrica de sesiones que se conectan a una base de datos embebida 
-    Session session=  HibernateUtil.getSessionFactory().openSession();
-    try{
-        //se inicia una transaccion para asegurara la grabación 
+
        session.beginTransaction();
        
        //se crea un objeto persona con sus datos correspondientes 
@@ -17,4 +14,4 @@
         session.save(objPersona);
         
         //confirma la grabación 
-        session.getTransaction().commit();`
+        session.getTransaction().commit();
