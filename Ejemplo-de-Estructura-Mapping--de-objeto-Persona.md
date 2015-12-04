@@ -13,6 +13,6 @@
     <property column="DV"           name="dv"            type="string"/>
   </class>  
     
-   
+   https://docs.jboss.org/hibernate/orm/3.5/reference/es-ES/html/associations.html#assoc-unidirectional-m21
   
 </hibernate-mapping>`
