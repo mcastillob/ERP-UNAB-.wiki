@@ -12,7 +12,13 @@
     <property column="RUT"          name="rut"           type="integer"/>
     <property column="DV"           name="dv"            type="string"/>
   </class>  
-    
-   https://docs.jboss.org/hibernate/orm/3.5/reference/es-ES/html/associations.html#assoc-unidirectional-m21
+
   
 </hibernate-mapping>`
+
+
+
+
+referencia de configuración API hibernate 
+https://docs.jboss.org/hibernate/orm/3.5/reference/es-ES/html/associations.html#assoc-unidirectional-m21
+ 
